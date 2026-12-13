@@ -69,13 +69,9 @@ BASE=http://localhost:3000 npm run test:e2e   # full browser run incl. offline +
 
 ## Deploy (Vercel + Supabase)
 
-1. Create a Supabase project, then link it and push the migrations:
-   ```bash
-   npx supabase link --project-ref YOUR_REF
-   ```
-   ```bash
-   npx supabase db push
-   ```
+1. Create a **new** Supabase project, then open **SQL Editor → New query**, paste
+   `supabase/production-setup.sql` and run it once. Run `supabase/verify-production.sql`
+   and confirm every row says `true`. (CLI alternative: `supabase link` + `supabase db push`.)
 2. In Supabase **Auth → URL configuration**, set the Site URL to your domain and add
    `https://YOUR_DOMAIN/reset` as a redirect URL (password reset emails). Configure SMTP for production email.
 3. In Vercel, set `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` and
