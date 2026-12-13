@@ -1,0 +1,11 @@
+{
+  "name": "ShopSheet",
+  "short_name": "ShopSheet",
+  "description": "Job sheets for small truck & trailer repair shops",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#c2410c",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
